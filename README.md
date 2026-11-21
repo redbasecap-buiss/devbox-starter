@@ -1,5 +1,7 @@
 # devbox-starter 🧰
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/redbasecap)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)](https://www.docker.com/)
 [![Shell](https://img.shields.io/badge/Shell-Bash%20%7C%20Zsh-4EAA25?logo=gnu-bash)](https://www.gnu.org/software/bash/)
